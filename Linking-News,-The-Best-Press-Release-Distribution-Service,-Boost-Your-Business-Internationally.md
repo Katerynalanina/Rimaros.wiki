@@ -16,4 +16,4 @@ Businesses which are struggling to create a name in the market often prefer to s
 ## Expert press release templates
 Linking News helps you to write a perfect press release for whichever purpose you look for along with a format. You can pick the best press release while drafting the information for your event or anything information that you want to spread among your audience. 
 
-For more information, visit www.linkingnews.com.
+For more information, visit [www.linkingnews.com](https://www.linkingnews.com/).
